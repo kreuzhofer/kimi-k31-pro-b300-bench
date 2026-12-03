@@ -35,4 +35,5 @@ performance claims. Run the scripts on your own hardware to get your own numbers
   licences and terms. Read and follow them before use.
 - The scripts change system state (RAID, filesystems, Docker configuration) and start a network service.
   Read them first and run them only on machines you own or administer. They are provided as is, without warranty.
-- No license file is included yet. Until one is added, all rights are reserved by the author.
+- The scripts and docs in this repository are released under the MIT License (see `LICENSE`). That licence does
+  not cover the third-party works listed above.
